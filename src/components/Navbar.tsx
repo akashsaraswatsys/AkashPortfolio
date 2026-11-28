@@ -62,7 +62,7 @@ const Navbar = () => {
         </ul>
 
         <a
-          href="/href={`${import.meta.env.BASE_URL}akashCV.pdf`}"
+          href="/href={`${import.meta.env.BASE_URL}AkashCV.pdf`}"
           className="nav-resume hover-target"
           download="akashCV.pdf"
           target="_blank"
