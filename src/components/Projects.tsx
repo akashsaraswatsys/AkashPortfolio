@@ -8,6 +8,15 @@ gsap.registerPlugin(ScrollTrigger)
 
 const projects = [
   {
+    title: 'Magma – Health Buzz',
+    subtitle: 'Health Insurance Domain',
+    description:
+      'Implemented end-to-end policy issuance and endorsement workflows with complex business rules and multi-step approval processes. Delivered multiple change requests (CRs) involving module enhancements while ensuring backward compatibility. Built and integrated third-party API integrations for payment gateways, document verification, and external data services. Working as a senior member — mentoring team members, conducting code reviews, and driving technical decisions across the project.',
+    tags: ['ASP.NET', 'C#', 'SQL Server', 'REST API', 'Integrations'],
+    color: '#f472b6',
+    icon: '🛡️',
+  },
+  {
     title: 'Raheja QBE – Health Buzz',
     subtitle: 'Health Insurance Domain',
     description:
@@ -26,15 +35,6 @@ const projects = [
     icon: '📑',
   },
   {
-    title: 'Core Base – Health Buzz',
-    subtitle: 'Health Insurance Domain',
-    description:
-      'Contributed to Policy, Endorsement, and Letter modules with a focus on enhancements and defect fixes. Ensured code quality and system reliability through thorough testing and reviews.',
-    tags: ['ASP.NET', 'C#', 'SQL Server'],
-    color: '#a78bfa',
-    icon: '📋',
-  },
-  {
     title: 'Motor Insurance Portal',
     subtitle: 'Motor Insurance Domain',
     description:
@@ -44,13 +44,13 @@ const projects = [
     icon: '🚗',
   },
   {
-    title: 'Magma – Health Buzz',
+    title: 'Core Base – Health Buzz',
     subtitle: 'Health Insurance Domain',
     description:
-      'Worked on policy insurance, endorsement and letters.',
-   tags: ['ASP.NET', 'C#', 'SQL Server', 'REST API'],
-    color: '#f472b6',
-    icon: '🛡️',
+      'Contributed to Policy, Endorsement, and Letter modules with a focus on enhancements and defect fixes. Ensured code quality and system reliability through thorough testing and reviews.',
+    tags: ['ASP.NET', 'C#', 'SQL Server'],
+    color: '#a78bfa',
+    icon: '📋',
   },
 ]
 

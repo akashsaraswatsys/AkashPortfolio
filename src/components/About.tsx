@@ -58,7 +58,7 @@ const About = () => {
           <h2 className="about-title">{splitTitle('About Me')}</h2>
           <div className="about-text">
             <p>
-              Dynamic <span className="highlight">Software Engineer</span> with 3 years of experience
+              Dynamic <span className="highlight">Software Engineer</span> with 3+ years of experience
               building enterprise applications using <span className="highlight">ASP.NET</span>,{' '}
               <span className="highlight">MVC</span>, and <span className="highlight">SQL Server</span>{' '}
               in Health and Motor Insurance domains.
@@ -125,7 +125,7 @@ const About = () => {
                 <br />
                 <span className="json-key">&nbsp;&nbsp;"domain"</span>: <span className="json-value">"Insurance"</span>,
                 <br />
-                <span className="json-key">&nbsp;&nbsp;"experience_years"</span>: <span className="json-number">3</span>,
+                <span className="json-key">&nbsp;&nbsp;"experience_years"</span>: <span className="json-number">3+</span>,
                 <br />
                 <span className="json-key">&nbsp;&nbsp;"loves"</span>: <span className="json-value">"Building scalable systems"</span>
                 <br />

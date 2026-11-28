@@ -13,29 +13,15 @@ const experiences = [
     period: 'Mar 2023 – Present',
     points: [
       'Led end-to-end development of insurance modules and workflow systems using ASP.NET, C#, and SQL Server, improving process automation and reducing manual intervention by up to 70%.',
+      'Implemented complete policy issuance and endorsement workflows for the Magma project, handling complex business rules, multi-step approval processes, and third-party integrations.',
+      'Delivered multiple change requests (CRs) involving enhancements to existing modules, ensuring backward compatibility and seamless rollouts.',
+      'Working as a senior member — mentoring team members, conducting code reviews, and driving technical decisions across projects.',
       'Led a team of two junior developers, managing task allocation, code reviews, and direct client communication.',
       'Collaborated with BA, QA, product teams, and client stakeholders to translate business requirements into robust .NET-based technical solutions delivered on schedule.',
       'Designed and integrated RESTful APIs and optimized SQL queries and workflows to reduce turnaround time for end users.',
       'Designed and developed the complete scenario for the QBE project — policy flows, letters, automated mailers, executable files, schedulers, and APIs.',
     ],
-    tags: ['ASP.NET', 'C#', 'SQL Server', 'MVC', 'Web API', 'RESTful APIs'],
-  },
-]
-
-const education = [
-  {
-    degree: 'B.Tech – Computer Science & Engineering',
-    school: 'RKGIT Ghaziabad',
-    location: 'Ghaziabad, Uttar Pradesh',
-    period: 'Aug 2019 – Jul 2023',
-    score: 'CGPA: 7.78',
-  },
-  {
-    degree: 'Intermediate (XII)',
-    school: 'SRS International School',
-    location: 'Mathura, India',
-    period: '2019',
-    score: 'Intermediate',
+    tags: ['ASP.NET', 'C#', 'SQL Server', 'MVC', 'Web API', 'RESTful APIs', 'Integrations'],
   },
 ]
 
@@ -58,14 +44,6 @@ const Experience = () => {
         {
           height: '100%', duration: 1.5, ease: 'power2.out',
           scrollTrigger: { trigger: '.experience-timeline', start: 'top 80%' },
-        }
-      )
-      gsap.fromTo(
-        '.edu-card',
-        { opacity: 0, y: 30 },
-        {
-          opacity: 1, y: 0, duration: 0.6, stagger: 0.15, ease: 'power2.out',
-          scrollTrigger: { trigger: '.education-grid', start: 'top 85%' },
         }
       )
     }, sectionRef)
@@ -104,37 +82,19 @@ const Experience = () => {
                 </div>
                 <span className="timeline-period">{exp.period}</span>
               </div>
+
               <ul className="timeline-points">
                 {exp.points.map((point, j) => (
                   <li key={j}>{point}</li>
                 ))}
               </ul>
+
               <div className="timeline-tags">
                 {exp.tags.map((tag, j) => (
                   <span key={j} className="timeline-tag">{tag}</span>
                 ))}
               </div>
             </div>
-          </div>
-        ))}
-      </div>
-
-      <h2 className="experience-heading education-heading">
-        <span className="heading-accent">Education</span>
-      </h2>
-
-      <div className="education-grid">
-        {education.map((edu, i) => (
-          <div key={i} className="edu-card hover-target">
-            <div className="edu-card-accent" />
-            <div className="edu-header">
-              <h3 className="edu-degree">{edu.degree}</h3>
-              <span className="edu-score">{edu.score}</span>
-            </div>
-            <p className="edu-school">{edu.school}</p>
-            <p className="edu-meta">
-              {edu.location} <span className="edu-period">• {edu.period}</span>
-            </p>
           </div>
         ))}
       </div>
